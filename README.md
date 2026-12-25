@@ -1,37 +1,69 @@
 # e-commerce-db
-Database schema for e-commerce (webstores) sites.
 
-## Description
+> Purpose: NOT DOCUMENTED in package.json. Add a one-line description.
 
-The diagram represents a generic base for web stores, and is the result of different projects.
+> Generated from the repository code on 2026-12-24. Facts only; items marked NOT DOCUMENTED / NOT RUN were not found or not executed.
 
-The diagram was created using [Dia](http://dia-installer.de).
+## At a glance
 
-In order to make changes and re-generate the sql statements you could use
-[parsediasql](https://metacpan.org/pod/distribution/Parse-Dia-SQL/bin/parsediasql), a perl application easy to install and use.
+| Item | Status |
+|---|---|
+| Pages found | 0 |
+| API routes found | 0 |
+| Database | none detected |
+| Local AI (Ollama) referenced in code | no |
+| Tests present | NO TESTS FOUND |
+| CI workflow | no |
+| Dockerfile | no |
+| Lockfile | NO LOCKFILE |
+| Install + build (this audit) | NOT RUN (no package.json) |
+| Tailwind in dependencies | no |
 
-`parsediasql --file ECommerceDB.dia --db postgres >> ecommercedb.sql`
+## Technology stack
 
-## Diagram
 
-![ECommerceDB.png](https://github.com/ramortegui/e-commerce-db/blob/master/ECommerceDB.png)
+Full table with runtime, CI and schema: [docs/TECH_STACK.md](docs/TECH_STACK.md).
 
-## Html info
+## Architecture
 
-[ecommerce-db.html](http://htmlpreview.github.io/?https://github.com/ramortegui/e-commerce-db/blob/master/export/ecommerce-db.html)
+Context and container views: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Role views (solution, enterprise, security, GRC, strategy): [docs/architecture/](docs/architecture/).
 
-## Scripts
+### Request flow
 
-[exports](https://github.com/ramortegui/e-commerce-db/blob/master/export/)
+```mermaid
+flowchart LR
+  B[Browser] --> P[Next.js page] --> R[API route]
+```
 
-    - ecommerce-db-db2.sql
-    - ecommerce-db-informix.sql
-    - ecommerce-db-ingres.sql
-    - ecommerce-db-mysql-innodb.sql
-    - ecommerce-db-mysql-myisam.sql
-    - ecommerce-db-oracle.sql
-    - ecommerce-db-postgres.sql
-    - ecommerce-db-sas.sql
-    - ecommerce-db-sqlite3fk.sql
-    - ecommerce-db-sqlite3.sql
-    - ecommerce-db-sybase.sql
+More: [docs/FLOWCHARTS.md](docs/FLOWCHARTS.md) and [docs/SEQUENCE_DIAGRAMS.md](docs/SEQUENCE_DIAGRAMS.md).
+
+## Run it
+
+```bash
+npm install
+```
+
+Default URL: NOT DOCUMENTED (no -p in scripts)
+
+## Configuration
+
+No environment variables found in code.
+
+
+## Pages
+
+
+## API routes
+
+None found.
+
+## Known gaps
+
+- No tests found.
+- No lockfile: builds are not reproducible.
+- No CI workflow.
+- Security review, load test and accessibility audit: NOT RUN.
+
+## License
+
+Private repository. No licence granted.
